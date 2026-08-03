@@ -264,6 +264,9 @@ extern const unsigned char cpy_f32_iq4_nl_data[];
 extern const uint64_t cpy_f32_q1_0_len;
 extern const unsigned char cpy_f32_q1_0_data[];
 
+extern const uint64_t cpy_f32_q2_0_len;
+extern const unsigned char cpy_f32_q2_0_data[];
+
 extern const uint64_t cpy_f32_q4_0_len;
 extern const unsigned char cpy_f32_q4_0_data[];
 
@@ -287,6 +290,9 @@ extern const unsigned char cpy_iq4_nl_f32_data[];
 
 extern const uint64_t cpy_q1_0_f32_len;
 extern const unsigned char cpy_q1_0_f32_data[];
+
+extern const uint64_t cpy_q2_0_f32_len;
+extern const unsigned char cpy_q2_0_f32_data[];
 
 extern const uint64_t cpy_q4_0_f32_len;
 extern const unsigned char cpy_q4_0_f32_data[];
@@ -356,6 +362,9 @@ extern const unsigned char dequant_nvfp4_data[];
 
 extern const uint64_t dequant_q1_0_len;
 extern const unsigned char dequant_q1_0_data[];
+
+extern const uint64_t dequant_q2_0_len;
+extern const unsigned char dequant_q2_0_data[];
 
 extern const uint64_t dequant_q2_k_len;
 extern const unsigned char dequant_q2_k_data[];
@@ -653,6 +662,12 @@ extern const unsigned char get_rows_q1_0_data[];
 
 extern const uint64_t get_rows_q1_0_f32_len;
 extern const unsigned char get_rows_q1_0_f32_data[];
+
+extern const uint64_t get_rows_q2_0_len;
+extern const unsigned char get_rows_q2_0_data[];
+
+extern const uint64_t get_rows_q2_0_f32_len;
+extern const unsigned char get_rows_q2_0_f32_data[];
 
 extern const uint64_t get_rows_q2_k_len;
 extern const unsigned char get_rows_q2_k_data[];
@@ -1319,6 +1334,42 @@ extern const unsigned char matmul_id_q1_0_f32_f16acc_data[];
 
 extern const uint64_t matmul_id_q1_0_f32_fp32_len;
 extern const unsigned char matmul_id_q1_0_f32_fp32_data[];
+
+extern const uint64_t matmul_id_q2_0_f16_len;
+extern const unsigned char matmul_id_q2_0_f16_data[];
+
+extern const uint64_t matmul_id_q2_0_f16_dot2_len;
+extern const unsigned char matmul_id_q2_0_f16_dot2_data[];
+
+extern const uint64_t matmul_id_q2_0_f16_dot2_f16acc_len;
+extern const unsigned char matmul_id_q2_0_f16_dot2_f16acc_data[];
+
+extern const uint64_t matmul_id_q2_0_f16_f16acc_len;
+extern const unsigned char matmul_id_q2_0_f16_f16acc_data[];
+
+extern const uint64_t matmul_id_q2_0_f16_fp32_len;
+extern const unsigned char matmul_id_q2_0_f16_fp32_data[];
+
+extern const uint64_t matmul_id_q2_0_f32_len;
+extern const unsigned char matmul_id_q2_0_f32_data[];
+
+extern const uint64_t matmul_id_q2_0_f32_dot2_len;
+extern const unsigned char matmul_id_q2_0_f32_dot2_data[];
+
+extern const uint64_t matmul_id_q2_0_f32_dot2_f16acc_len;
+extern const unsigned char matmul_id_q2_0_f32_dot2_f16acc_data[];
+
+extern const uint64_t matmul_id_q2_0_f32_f16acc_len;
+extern const unsigned char matmul_id_q2_0_f32_f16acc_data[];
+
+extern const uint64_t matmul_id_q2_0_f32_fp32_len;
+extern const unsigned char matmul_id_q2_0_f32_fp32_data[];
+
+extern const uint64_t matmul_id_q2_0_q8_1_len;
+extern const unsigned char matmul_id_q2_0_q8_1_data[];
+
+extern const uint64_t matmul_id_q2_0_q8_1_fp32_len;
+extern const unsigned char matmul_id_q2_0_q8_1_fp32_data[];
 
 extern const uint64_t matmul_id_q2_k_f16_len;
 extern const unsigned char matmul_id_q2_k_f16_data[];
@@ -2378,6 +2429,60 @@ extern const unsigned char matmul_id_subgroup_q1_0_f32_f16acc_cm1_data[];
 
 extern const uint64_t matmul_id_subgroup_q1_0_f32_fp32_len;
 extern const unsigned char matmul_id_subgroup_q1_0_f32_fp32_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_cm1_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_cm1_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_cm2_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_cm2_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_dot2_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_dot2_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_dot2_f16acc_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_dot2_f16acc_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_f16acc_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_f16acc_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_f16acc_cm1_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_f16acc_cm1_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_f16acc_cm2_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_f16acc_cm2_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f16_fp32_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f16_fp32_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_cm1_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_cm1_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_dot2_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_dot2_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_dot2_f16acc_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_dot2_f16acc_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_f16acc_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_f16acc_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_f16acc_cm1_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_f16acc_cm1_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_f32_fp32_len;
+extern const unsigned char matmul_id_subgroup_q2_0_f32_fp32_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_q8_1_len;
+extern const unsigned char matmul_id_subgroup_q2_0_q8_1_data[];
+
+extern const uint64_t matmul_id_subgroup_q2_0_q8_1_fp32_len;
+extern const unsigned char matmul_id_subgroup_q2_0_q8_1_fp32_data[];
 
 extern const uint64_t matmul_id_subgroup_q2_k_f16_len;
 extern const unsigned char matmul_id_subgroup_q2_k_f16_data[];
@@ -3501,6 +3606,60 @@ extern const unsigned char matmul_q1_0_f32_f16acc_cm1_data[];
 extern const uint64_t matmul_q1_0_f32_fp32_len;
 extern const unsigned char matmul_q1_0_f32_fp32_data[];
 
+extern const uint64_t matmul_q2_0_f16_len;
+extern const unsigned char matmul_q2_0_f16_data[];
+
+extern const uint64_t matmul_q2_0_f16_cm1_len;
+extern const unsigned char matmul_q2_0_f16_cm1_data[];
+
+extern const uint64_t matmul_q2_0_f16_cm2_len;
+extern const unsigned char matmul_q2_0_f16_cm2_data[];
+
+extern const uint64_t matmul_q2_0_f16_dot2_len;
+extern const unsigned char matmul_q2_0_f16_dot2_data[];
+
+extern const uint64_t matmul_q2_0_f16_dot2_f16acc_len;
+extern const unsigned char matmul_q2_0_f16_dot2_f16acc_data[];
+
+extern const uint64_t matmul_q2_0_f16_f16acc_len;
+extern const unsigned char matmul_q2_0_f16_f16acc_data[];
+
+extern const uint64_t matmul_q2_0_f16_f16acc_cm1_len;
+extern const unsigned char matmul_q2_0_f16_f16acc_cm1_data[];
+
+extern const uint64_t matmul_q2_0_f16_f16acc_cm2_len;
+extern const unsigned char matmul_q2_0_f16_f16acc_cm2_data[];
+
+extern const uint64_t matmul_q2_0_f16_fp32_len;
+extern const unsigned char matmul_q2_0_f16_fp32_data[];
+
+extern const uint64_t matmul_q2_0_f32_len;
+extern const unsigned char matmul_q2_0_f32_data[];
+
+extern const uint64_t matmul_q2_0_f32_cm1_len;
+extern const unsigned char matmul_q2_0_f32_cm1_data[];
+
+extern const uint64_t matmul_q2_0_f32_dot2_len;
+extern const unsigned char matmul_q2_0_f32_dot2_data[];
+
+extern const uint64_t matmul_q2_0_f32_dot2_f16acc_len;
+extern const unsigned char matmul_q2_0_f32_dot2_f16acc_data[];
+
+extern const uint64_t matmul_q2_0_f32_f16acc_len;
+extern const unsigned char matmul_q2_0_f32_f16acc_data[];
+
+extern const uint64_t matmul_q2_0_f32_f16acc_cm1_len;
+extern const unsigned char matmul_q2_0_f32_f16acc_cm1_data[];
+
+extern const uint64_t matmul_q2_0_f32_fp32_len;
+extern const unsigned char matmul_q2_0_f32_fp32_data[];
+
+extern const uint64_t matmul_q2_0_q8_1_len;
+extern const unsigned char matmul_q2_0_q8_1_data[];
+
+extern const uint64_t matmul_q2_0_q8_1_fp32_len;
+extern const unsigned char matmul_q2_0_q8_1_fp32_data[];
+
 extern const uint64_t matmul_q2_k_f16_len;
 extern const unsigned char matmul_q2_k_f16_data[];
 
@@ -4284,6 +4443,24 @@ extern const unsigned char mul_mat_vec_id_q1_0_f32_f32_subgroup_data[];
 extern const uint64_t mul_mat_vec_id_q1_0_f32_f32_subgroup_no_shmem_len;
 extern const unsigned char mul_mat_vec_id_q1_0_f32_f32_subgroup_no_shmem_data[];
 
+extern const uint64_t mul_mat_vec_id_q2_0_f32_f32_len;
+extern const unsigned char mul_mat_vec_id_q2_0_f32_f32_data[];
+
+extern const uint64_t mul_mat_vec_id_q2_0_f32_f32_subgroup_len;
+extern const unsigned char mul_mat_vec_id_q2_0_f32_f32_subgroup_data[];
+
+extern const uint64_t mul_mat_vec_id_q2_0_f32_f32_subgroup_no_shmem_len;
+extern const unsigned char mul_mat_vec_id_q2_0_f32_f32_subgroup_no_shmem_data[];
+
+extern const uint64_t mul_mat_vec_id_q2_0_q8_1_f32_len;
+extern const unsigned char mul_mat_vec_id_q2_0_q8_1_f32_data[];
+
+extern const uint64_t mul_mat_vec_id_q2_0_q8_1_f32_subgroup_len;
+extern const unsigned char mul_mat_vec_id_q2_0_q8_1_f32_subgroup_data[];
+
+extern const uint64_t mul_mat_vec_id_q2_0_q8_1_f32_subgroup_no_shmem_len;
+extern const unsigned char mul_mat_vec_id_q2_0_q8_1_f32_subgroup_no_shmem_data[];
+
 extern const uint64_t mul_mat_vec_id_q2_k_f32_f32_len;
 extern const unsigned char mul_mat_vec_id_q2_k_f32_f32_data[];
 
@@ -4716,6 +4893,33 @@ extern const unsigned char mul_mat_vec_q1_0_f32_f32_subgroup_data[];
 extern const uint64_t mul_mat_vec_q1_0_f32_f32_subgroup_no_shmem_len;
 extern const unsigned char mul_mat_vec_q1_0_f32_f32_subgroup_no_shmem_data[];
 
+extern const uint64_t mul_mat_vec_q2_0_f16_f32_len;
+extern const unsigned char mul_mat_vec_q2_0_f16_f32_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_f16_f32_subgroup_len;
+extern const unsigned char mul_mat_vec_q2_0_f16_f32_subgroup_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_f16_f32_subgroup_no_shmem_len;
+extern const unsigned char mul_mat_vec_q2_0_f16_f32_subgroup_no_shmem_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_f32_f32_len;
+extern const unsigned char mul_mat_vec_q2_0_f32_f32_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_f32_f32_subgroup_len;
+extern const unsigned char mul_mat_vec_q2_0_f32_f32_subgroup_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_f32_f32_subgroup_no_shmem_len;
+extern const unsigned char mul_mat_vec_q2_0_f32_f32_subgroup_no_shmem_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_q8_1_f32_len;
+extern const unsigned char mul_mat_vec_q2_0_q8_1_f32_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_q8_1_f32_subgroup_len;
+extern const unsigned char mul_mat_vec_q2_0_q8_1_f32_subgroup_data[];
+
+extern const uint64_t mul_mat_vec_q2_0_q8_1_f32_subgroup_no_shmem_len;
+extern const unsigned char mul_mat_vec_q2_0_q8_1_f32_subgroup_no_shmem_data[];
+
 extern const uint64_t mul_mat_vec_q2_k_f16_f32_len;
 extern const unsigned char mul_mat_vec_q2_k_f16_f32_data[];
 
@@ -5007,8 +5211,14 @@ extern const unsigned char opt_step_adamw_f32_data[];
 extern const uint64_t opt_step_sgd_f32_len;
 extern const unsigned char opt_step_sgd_f32_data[];
 
+extern const uint64_t out_prod_f32_len;
+extern const unsigned char out_prod_f32_data[];
+
 extern const uint64_t pad_f32_len;
 extern const unsigned char pad_f32_data[];
+
+extern const uint64_t pool1d_f32_len;
+extern const unsigned char pool1d_f32_data[];
 
 extern const uint64_t pool2d_f32_len;
 extern const unsigned char pool2d_f32_data[];
@@ -5112,65 +5322,137 @@ extern const unsigned char rwkv_wkv7_f32_data[];
 extern const uint64_t scale_f32_len;
 extern const unsigned char scale_f32_data[];
 
-extern const uint64_t set_rows_bf16_i32_len;
-extern const unsigned char set_rows_bf16_i32_data[];
+extern const uint64_t set_rows_f16_bf16_i32_len;
+extern const unsigned char set_rows_f16_bf16_i32_data[];
 
-extern const uint64_t set_rows_bf16_i64_len;
-extern const unsigned char set_rows_bf16_i64_data[];
+extern const uint64_t set_rows_f16_bf16_i64_len;
+extern const unsigned char set_rows_f16_bf16_i64_data[];
 
-extern const uint64_t set_rows_f16_i32_len;
-extern const unsigned char set_rows_f16_i32_data[];
+extern const uint64_t set_rows_f16_f16_i32_len;
+extern const unsigned char set_rows_f16_f16_i32_data[];
 
-extern const uint64_t set_rows_f16_i64_len;
-extern const unsigned char set_rows_f16_i64_data[];
+extern const uint64_t set_rows_f16_f16_i64_len;
+extern const unsigned char set_rows_f16_f16_i64_data[];
 
-extern const uint64_t set_rows_f32_i32_len;
-extern const unsigned char set_rows_f32_i32_data[];
+extern const uint64_t set_rows_f16_f32_i32_len;
+extern const unsigned char set_rows_f16_f32_i32_data[];
 
-extern const uint64_t set_rows_f32_i64_len;
-extern const unsigned char set_rows_f32_i64_data[];
+extern const uint64_t set_rows_f16_f32_i64_len;
+extern const unsigned char set_rows_f16_f32_i64_data[];
 
-extern const uint64_t set_rows_iq4_nl_i32_len;
-extern const unsigned char set_rows_iq4_nl_i32_data[];
+extern const uint64_t set_rows_f16_iq4_nl_i32_len;
+extern const unsigned char set_rows_f16_iq4_nl_i32_data[];
 
-extern const uint64_t set_rows_iq4_nl_i64_len;
-extern const unsigned char set_rows_iq4_nl_i64_data[];
+extern const uint64_t set_rows_f16_iq4_nl_i64_len;
+extern const unsigned char set_rows_f16_iq4_nl_i64_data[];
 
-extern const uint64_t set_rows_q1_0_i32_len;
-extern const unsigned char set_rows_q1_0_i32_data[];
+extern const uint64_t set_rows_f16_q1_0_i32_len;
+extern const unsigned char set_rows_f16_q1_0_i32_data[];
 
-extern const uint64_t set_rows_q1_0_i64_len;
-extern const unsigned char set_rows_q1_0_i64_data[];
+extern const uint64_t set_rows_f16_q1_0_i64_len;
+extern const unsigned char set_rows_f16_q1_0_i64_data[];
 
-extern const uint64_t set_rows_q4_0_i32_len;
-extern const unsigned char set_rows_q4_0_i32_data[];
+extern const uint64_t set_rows_f16_q2_0_i32_len;
+extern const unsigned char set_rows_f16_q2_0_i32_data[];
 
-extern const uint64_t set_rows_q4_0_i64_len;
-extern const unsigned char set_rows_q4_0_i64_data[];
+extern const uint64_t set_rows_f16_q2_0_i64_len;
+extern const unsigned char set_rows_f16_q2_0_i64_data[];
 
-extern const uint64_t set_rows_q4_1_i32_len;
-extern const unsigned char set_rows_q4_1_i32_data[];
+extern const uint64_t set_rows_f16_q4_0_i32_len;
+extern const unsigned char set_rows_f16_q4_0_i32_data[];
 
-extern const uint64_t set_rows_q4_1_i64_len;
-extern const unsigned char set_rows_q4_1_i64_data[];
+extern const uint64_t set_rows_f16_q4_0_i64_len;
+extern const unsigned char set_rows_f16_q4_0_i64_data[];
 
-extern const uint64_t set_rows_q5_0_i32_len;
-extern const unsigned char set_rows_q5_0_i32_data[];
+extern const uint64_t set_rows_f16_q4_1_i32_len;
+extern const unsigned char set_rows_f16_q4_1_i32_data[];
 
-extern const uint64_t set_rows_q5_0_i64_len;
-extern const unsigned char set_rows_q5_0_i64_data[];
+extern const uint64_t set_rows_f16_q4_1_i64_len;
+extern const unsigned char set_rows_f16_q4_1_i64_data[];
 
-extern const uint64_t set_rows_q5_1_i32_len;
-extern const unsigned char set_rows_q5_1_i32_data[];
+extern const uint64_t set_rows_f16_q5_0_i32_len;
+extern const unsigned char set_rows_f16_q5_0_i32_data[];
 
-extern const uint64_t set_rows_q5_1_i64_len;
-extern const unsigned char set_rows_q5_1_i64_data[];
+extern const uint64_t set_rows_f16_q5_0_i64_len;
+extern const unsigned char set_rows_f16_q5_0_i64_data[];
 
-extern const uint64_t set_rows_q8_0_i32_len;
-extern const unsigned char set_rows_q8_0_i32_data[];
+extern const uint64_t set_rows_f16_q5_1_i32_len;
+extern const unsigned char set_rows_f16_q5_1_i32_data[];
 
-extern const uint64_t set_rows_q8_0_i64_len;
-extern const unsigned char set_rows_q8_0_i64_data[];
+extern const uint64_t set_rows_f16_q5_1_i64_len;
+extern const unsigned char set_rows_f16_q5_1_i64_data[];
+
+extern const uint64_t set_rows_f16_q8_0_i32_len;
+extern const unsigned char set_rows_f16_q8_0_i32_data[];
+
+extern const uint64_t set_rows_f16_q8_0_i64_len;
+extern const unsigned char set_rows_f16_q8_0_i64_data[];
+
+extern const uint64_t set_rows_f32_bf16_i32_len;
+extern const unsigned char set_rows_f32_bf16_i32_data[];
+
+extern const uint64_t set_rows_f32_bf16_i64_len;
+extern const unsigned char set_rows_f32_bf16_i64_data[];
+
+extern const uint64_t set_rows_f32_f16_i32_len;
+extern const unsigned char set_rows_f32_f16_i32_data[];
+
+extern const uint64_t set_rows_f32_f16_i64_len;
+extern const unsigned char set_rows_f32_f16_i64_data[];
+
+extern const uint64_t set_rows_f32_f32_i32_len;
+extern const unsigned char set_rows_f32_f32_i32_data[];
+
+extern const uint64_t set_rows_f32_f32_i64_len;
+extern const unsigned char set_rows_f32_f32_i64_data[];
+
+extern const uint64_t set_rows_f32_iq4_nl_i32_len;
+extern const unsigned char set_rows_f32_iq4_nl_i32_data[];
+
+extern const uint64_t set_rows_f32_iq4_nl_i64_len;
+extern const unsigned char set_rows_f32_iq4_nl_i64_data[];
+
+extern const uint64_t set_rows_f32_q1_0_i32_len;
+extern const unsigned char set_rows_f32_q1_0_i32_data[];
+
+extern const uint64_t set_rows_f32_q1_0_i64_len;
+extern const unsigned char set_rows_f32_q1_0_i64_data[];
+
+extern const uint64_t set_rows_f32_q2_0_i32_len;
+extern const unsigned char set_rows_f32_q2_0_i32_data[];
+
+extern const uint64_t set_rows_f32_q2_0_i64_len;
+extern const unsigned char set_rows_f32_q2_0_i64_data[];
+
+extern const uint64_t set_rows_f32_q4_0_i32_len;
+extern const unsigned char set_rows_f32_q4_0_i32_data[];
+
+extern const uint64_t set_rows_f32_q4_0_i64_len;
+extern const unsigned char set_rows_f32_q4_0_i64_data[];
+
+extern const uint64_t set_rows_f32_q4_1_i32_len;
+extern const unsigned char set_rows_f32_q4_1_i32_data[];
+
+extern const uint64_t set_rows_f32_q4_1_i64_len;
+extern const unsigned char set_rows_f32_q4_1_i64_data[];
+
+extern const uint64_t set_rows_f32_q5_0_i32_len;
+extern const unsigned char set_rows_f32_q5_0_i32_data[];
+
+extern const uint64_t set_rows_f32_q5_0_i64_len;
+extern const unsigned char set_rows_f32_q5_0_i64_data[];
+
+extern const uint64_t set_rows_f32_q5_1_i32_len;
+extern const unsigned char set_rows_f32_q5_1_i32_data[];
+
+extern const uint64_t set_rows_f32_q5_1_i64_len;
+extern const unsigned char set_rows_f32_q5_1_i64_data[];
+
+extern const uint64_t set_rows_f32_q8_0_i32_len;
+extern const unsigned char set_rows_f32_q8_0_i32_data[];
+
+extern const uint64_t set_rows_f32_q8_0_i64_len;
+extern const unsigned char set_rows_f32_q8_0_i64_data[];
 
 extern const uint64_t sgn_f16_len;
 extern const unsigned char sgn_f16_data[];
@@ -5371,6 +5653,8 @@ extern const void * arr_dmmv_f16_f16_f32_data[3];
 extern const uint64_t arr_dmmv_f16_f16_f32_len[3];
 extern const void * arr_dmmv_q1_0_f16_f32_data[3];
 extern const uint64_t arr_dmmv_q1_0_f16_f32_len[3];
+extern const void * arr_dmmv_q2_0_f16_f32_data[3];
+extern const uint64_t arr_dmmv_q2_0_f16_f32_len[3];
 extern const void * arr_dmmv_q4_0_f16_f32_data[3];
 extern const uint64_t arr_dmmv_q4_0_f16_f32_len[3];
 extern const void * arr_dmmv_q4_1_f16_f32_data[3];
@@ -5427,6 +5711,10 @@ extern const void * arr_dmmv_q1_0_f32_f32_data[3];
 extern const uint64_t arr_dmmv_q1_0_f32_f32_len[3];
 extern const void * arr_dmmv_id_q1_0_f32_f32_data[3];
 extern const uint64_t arr_dmmv_id_q1_0_f32_f32_len[3];
+extern const void * arr_dmmv_q2_0_f32_f32_data[3];
+extern const uint64_t arr_dmmv_q2_0_f32_f32_len[3];
+extern const void * arr_dmmv_id_q2_0_f32_f32_data[3];
+extern const uint64_t arr_dmmv_id_q2_0_f32_f32_len[3];
 extern const void * arr_dmmv_q4_0_f32_f32_data[3];
 extern const uint64_t arr_dmmv_q4_0_f32_f32_len[3];
 extern const void * arr_dmmv_id_q4_0_f32_f32_data[3];
@@ -5515,6 +5803,10 @@ extern const void * arr_dmmv_bf16_f32_f32_data[3];
 extern const uint64_t arr_dmmv_bf16_f32_f32_len[3];
 extern const void * arr_dmmv_id_bf16_f32_f32_data[3];
 extern const uint64_t arr_dmmv_id_bf16_f32_f32_len[3];
+extern const void * arr_dmmv_q2_0_q8_1_f32_data[3];
+extern const uint64_t arr_dmmv_q2_0_q8_1_f32_len[3];
+extern const void * arr_dmmv_id_q2_0_q8_1_f32_data[3];
+extern const uint64_t arr_dmmv_id_q2_0_q8_1_f32_len[3];
 extern const void * arr_dmmv_q4_0_q8_1_f32_data[3];
 extern const uint64_t arr_dmmv_q4_0_q8_1_f32_len[3];
 extern const void * arr_dmmv_id_q4_0_q8_1_f32_data[3];
